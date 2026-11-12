@@ -1,8 +1,7 @@
 # Week 11 – AI & Labor
 
 ## The Artifact
-Describe or embed your artifact here.
-Include images, links, or media as appropriate.
+![](../images/Make-10.png)
 
 ## Process Notes
 How did you make this?
@@ -14,6 +13,4 @@ Respond to this week’s reflection prompt in 200–300 words.
 
 ## Attribution & AI Use
 - Tools used:
-- AI prompts (summary):
-- What AI generated:
 - What you changed or decided:
