@@ -17,7 +17,7 @@ What assumptions about human-AI relations does it reveal?
 
 - Many people assume that because we push away AI, we can never develop further. I am taking a stance that says we need to find a happy medium. We shouldn’t have to push away AI because, yes, it can help with certain aspects of life, but there are some things that should not have this integration. In my mind, we should not have robots or AI bots in political power. There are so many sayings that the US is “for the people, by the people”. Why would we have AI serve the people when it can’t even have human emotions?
 
-## Reflection
+## Reflection of Make
 
 Is this future desirable? Avoidable? Inevitable?
 
@@ -30,6 +30,12 @@ What does this future reveal about the present?
 What would need to change to get to (or avoid) this future?
 
 - We need to learn more about AI. While this is a scary idea to think about, it will make or break our future and connection to technology. I believe that if we educate ourselves about how AI works, we may be able to find a way to define ethical use. In my mind, we cannot shut out the technology entirely, but we should find a way to interweave it into life without having it take over everything we do. For example, my dad is a software engineer. He uses AI in his work by allowing it to do busy work that is introductory for him. This makes his ability be focused on the more advanced aspects of coding. I think there is a way that we can do the same for many careers. 
+
+## Reflection for Week 13
+
+Do you imagine AI futures as utopian, dystopian, or in-between? What do your visions reveal about us today?
+
+I think that our future with AI could be between a utopia and a dystopia. I think how dystopian/utopian the future is depends on the motivation behind our use. Suppose we use it in a way that can be deemed harmful, like targeting people who may look a certain way. If we start to use it in a harmful and bigoted way, then our world would start to look more dystopian. However, if we look at it in a more positive light, we can move to a world that is focused on actual improvement. We can look into actually improving how we integrate AI with education in a way that won't limit how much we learn. We can not only have a world that moves to a better future, but it would look more utopian. This shows us that, in today's world, there is so much at stake when it comes to world events and progress. It also shows us how much we don't know about AI. We don't know much and are also not making many efforts to improve that understanding. 
 
 ## Attribution & AI Use
 - Tools used: Canva, Pinterest, RemoveBackgroundPNG
