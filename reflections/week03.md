@@ -2,3 +2,5 @@
 # Week 3 Reflection
 
 Reflect 3: What does “authenticity” mean when identity is co-constructed with AI?
+
+For me, authenticity is the creation and use of ideas made by oneself. When AI is integrated into these ideas, there is less creativity that reflects you and your experiences. Having AI in these ideas isn't inherently bad; however, it can make the result less authentic than it would be if we were at the heart of every part. We can not have AI shape our identity because that disregards everything that our brains are designed to do. Our brains are ever changing that grow stronger with our learning. AI can not show us this because it never works for a solution; all the info is at its disposal. I think once AI is involved with projects, authenticity becomes a focus on the process rather than the product. If we start with an original idea, we can trace the usage of AI after and see what changed and how we accept or change these ideas. 
