@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Danielle Baglieri's DH101 portfolio writing and project notes.">
+  <meta name="author" content="Danielle Baglieri">
+  <title>Portfolio Reader | Danielle Baglieri</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html#hero" class="nav-brand" aria-label="Danielle Baglieri Homepage">
+        <div class="nav-logo-mark">DB</div>
+        <div class="nav-brand-text">
+          <span class="nav-brand-name">Danielle Baglieri</span>
+          <span class="nav-brand-tag">DH101 Critical Making</span>
+        </div>
+      </a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="index.html#hero" class="nav-link">Home</a></li>
+          <li><a href="index.html#makes" class="nav-link">Weekly Makes</a></li>
+          <li><a href="index.html#reflections" class="nav-link">Reflections</a></li>
+          <li><a href="index.html#about" class="nav-link">About & Ethics</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Switch to light mode">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 9H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+          </svg>
+        </button>
+        <button id="mobile-menu-toggle" class="mobile-menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg style="width: 1.25rem; height: 1.25rem;" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="section reader-section">
+    <div class="container reader-container">
+      <div class="section-header reader-header">
+        <span class="section-tag" id="reader-label">Portfolio</span>
+        <h1 class="section-title" id="reader-title">Loading document</h1>
+        <p class="section-subtitle" id="reader-subtitle">Portfolio writing and project notes</p>
+      </div>
+
+      <nav class="reader-related" id="reader-related" aria-label="Related documents"></nav>
+
+      <article class="reader-content" id="reader-content" aria-live="polite">
+        <p>Loading document...</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Danielle Baglieri</strong>
+        <span>Digital Humanities 101 • Critical Making Portfolio</span>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="index.html#hero">Home</a>
+        <a href="index.html#makes">Makes</a>
+        <a href="index.html#reflections">Reflections</a>
+        <a href="index.html#about">Ethics & About</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/marked@15.0.7/marked.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/dompurify@3.2.6/dist/purify.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/reader.js"></script>
+</body>
+</html>

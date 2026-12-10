@@ -1,7 +1,7 @@
 # Week 7 – Mapping AI Worlds
 
 ## The Artifact
-https://www.google.com/maps/d/u/0/edit?mid=1fGvejb1rJ83S-KCGa6CKYE3CWI27DA0&usp=sharing 
+<iframe src="https://www.google.com/maps/d/embed?mid=1fGvejb1rJ83S-KCGa6CKYE3CWI27DA0&ehbc=2E312F" width="640" height="480"></iframe> 
 
 This map shows Anthropic (Pink) and Open AI (Blue). It shows the headquarters (square) for each comapny, data centers (cameras), mining cites (hearts) and finally, content moderation and data labor cites (the letter X).
 
