@@ -14,7 +14,7 @@ async function loadDocument() {
   }
 
   try {
-    const response = await fetch(source);
+    const response = await fetch(source, { cache: 'no-store' });
     if (!response.ok) throw new Error('Document not found');
 
     const markdown = await response.text();
