@@ -3,3 +3,5 @@
 # Week 2 Reflection
 
 Reflect 2: Can AI help us define what it means to be human, or does it reduce us to patterns?
+
+AI cannot help us define what it means to be human. Human thought is a combination of unique experiences, intention, and understanding. Why would we want something that lacks all of these things to tell us how to do them? AI is something that could never replicate what it is to be human because it is also just a mirror of what we want to hear; it never questions our actions or thoughts. To be human is to have changing perspectives and to debate things in your mind to see what is more accurate. AI just spits out the most likely answer based on science or history. This is almost confirmation bias. Without disagreement and conflict, we will never adapt and improve our brains. Being human is found through life experiences and how those experiences impact the ideals and values that we hold today. AI cannot do that because it lacks experiences that shape us; it is just programmed and holds facts. While helpful in certain circumstances, it cannot help us define what it means to be human. 
