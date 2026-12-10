@@ -3,3 +3,5 @@
 # Week 6 Reflection
 
 Reflect 6: What do we gain/lose when machines “read” literature for us?
+
+When we have a machine read something for us, we lose our own individuality in the analysis. The analysis that we do regarding certain texts often reflects our own personal experiences, and we can do a deep dive into how these things really impact each other. Without this area of personal experience, we lack an emotional connection. This connection is key when looking at the meaning behind the author's words. In English classes, you tend to look at the history of the author or the time period because this can give one insight into the meaning behind metaphors or just the text in general. However, when we are taking historical context into account, it may be helpful to use AI as a sort of assistant. You can ask questions about the life of the author and the time period that the work was written/produced in. This can be helpful because when you lack knowledge in a certain area, having something to help you can push your analytical skills as long as there isn’t an over-reliance. 

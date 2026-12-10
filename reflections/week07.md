@@ -3,3 +3,5 @@
 # Week 7 Reflection
 
 Reflect 7: How does AI reshape global geographies of power, labor, and environment?
+
+AI reshapes global geographies by changing how we extract resources and how work is divided. We can see this in the expansion of urban areas and the depletion of rural spaces. Rural land is increasingly used for data centers. This strains local resources as demand pulls them toward data centers. As for labor and power, when we pull back the curtain, we can see that there are millions of "ghost workers" who endure highly surveilled, low-wage data labeling and psychologically traumatic content moderation. This work creates a greater divide between socio-economic statuses. People who may lack financial stress don't go out to seek jobs that are not interested in experience or degrees. This tends to be the higher economic status. People with high financial stress are more likely to endure these kinds of stressors. They are more likely to endure this abuse described above. This stress creates a divide where the people who have more economic status feel as if they are above the people with lower status. This forces that divide. 

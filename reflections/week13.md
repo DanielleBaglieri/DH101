@@ -3,3 +3,5 @@
 # Week 13 Reflection
 
 Reflect 13: Do we imagine AI futures as utopian, dystopian, or something in between? What do those visions reveal about us?
+
+I think that our future with AI could be between a utopia and a dystopia. I think how dystopian/utopian the future is depends on the motivation behind our use. Suppose we use it in a way that can be deemed harmful, like targeting people who may look a certain way. If we start to use it in a harmful and bigoted way, then our world would start to look more dystopian. However, if we look at it in a more positive light, we can move to a world that is focused on actual improvement. We can look into actually improving how we integrate AI with education in a way that won't limit how much we learn. We can not only have a world that moves to a better future, but it would look more utopian. This shows us that, in today's world, there is so much at stake when it comes to world events and progress. It also shows us how much we don't know about AI. We don't know much and are also not making many efforts to improve that understanding. 
