@@ -5,6 +5,8 @@
 
 This map shows Anthropic (Pink) and Open AI (Blue). It shows the headquarters (square) for each comapny, data centers (cameras), mining cites (hearts) and finally, content moderation and data labor cites (the letter X).
 
+<iframe src="https://embed.kumu.io/0a6fe565cfc8a9ca4a735770069ffbc7" width="940" height="600" frameborder="0"></iframe>
+
 ## Research
 What sources did you use?
 

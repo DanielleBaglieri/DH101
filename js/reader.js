@@ -34,22 +34,56 @@ async function loadDocument() {
     }
 
     const rendered = document.createElement('div');
-    rendered.innerHTML = DOMPurify.sanitize(marked.parse(body));
-    rendered.querySelectorAll('[href], [src]').forEach(element => {
-      for (const attribute of ['href', 'src']) {
-        const value = element.getAttribute(attribute);
-        if (value && !/^(?:[a-z][a-z\d+.-]*:|\/|#)/i.test(value)) {
-          element.setAttribute(attribute, new URL(value, new URL(source, window.location.href)).href);
+    const iframePattern = /<iframe\b[^>]*>[^]*?<\/iframe>|<iframe\b[^>]*\/?\s*>/gi;
+    const allowedEmbedHosts = new Set([
+      'embed.kumu.io',
+      'www.google.com',
+      'drive.google.com',
+      'drive.usercontent.google.com',
+      'horse-wzvnhl.my.canva.site'
+    ]);
+    let cursor = 0;
+
+    for (const match of body.matchAll(iframePattern)) {
+      const markdownChunk = body.slice(cursor, match.index);
+      if (markdownChunk.trim()) {
+        const chunk = document.createElement('div');
+        chunk.innerHTML = DOMPurify.sanitize(marked.parse(markdownChunk), {
+          ADD_TAGS: ['iframe'],
+          ADD_ATTR: ['src', 'width', 'height', 'frameborder', 'allow', 'allowfullscreen', 'loading', 'title', 'referrerpolicy']
+        });
+        rendered.append(...chunk.childNodes);
+      }
+
+      const iframeTemplate = document.createElement('template');
+      iframeTemplate.innerHTML = DOMPurify.sanitize(match[0], {
+        ADD_TAGS: ['iframe'],
+        ADD_ATTR: ['src', 'width', 'height', 'frameborder', 'allow', 'allowfullscreen', 'loading', 'title', 'referrerpolicy']
+      });
+      const iframe = iframeTemplate.content.querySelector('iframe');
+      if (iframe) {
+        try {
+          const url = new URL(iframe.src);
+          if (url.protocol === 'https:' && allowedEmbedHosts.has(url.hostname)) {
+            rendered.append(iframe);
+          }
+        } catch {
+          // Ignore invalid iframe URLs.
         }
       }
-      const href = element.getAttribute('href');
-      if (href?.endsWith('.md')) {
-        const documentPath = new URL(href).pathname.replace(/^\//, '');
-        if (/^(makes|reflections|pages)\/[\w-]+\.md$/.test(documentPath)) {
-          element.setAttribute('href', `reader.html?v=20261212&source=${encodeURIComponent(documentPath)}`);
-        }
-      }
-    });
+
+      cursor = match.index + match[0].length;
+    }
+
+    const finalChunk = body.slice(cursor);
+    if (finalChunk.trim()) {
+      const chunk = document.createElement('div');
+      chunk.innerHTML = DOMPurify.sanitize(marked.parse(finalChunk), {
+        ADD_TAGS: ['iframe'],
+        ADD_ATTR: ['src', 'width', 'height', 'frameborder', 'allow', 'allowfullscreen', 'loading', 'title', 'referrerpolicy']
+      });
+      rendered.append(...chunk.childNodes);
+    }
     content.replaceChildren(...rendered.childNodes);
 
     if (week && (folder === 'makes' || folder === 'reflections')) {
