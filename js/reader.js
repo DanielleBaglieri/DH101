@@ -49,16 +49,16 @@ async function loadDocument() {
       if (markdownChunk.trim()) {
         const chunk = document.createElement('div');
         chunk.innerHTML = DOMPurify.sanitize(marked.parse(markdownChunk), {
-          ADD_TAGS: ['iframe'],
-          ADD_ATTR: ['src', 'width', 'height', 'frameborder', 'allow', 'allowfullscreen', 'loading', 'title', 'referrerpolicy']
+          ADD_TAGS: ['iframe', 'audio-player'],
+          ADD_ATTR: ['src', 'width', 'height', 'frameborder', 'allow', 'allowfullscreen', 'loading', 'title', 'referrerpolicy', 'label']
         });
         rendered.append(...chunk.childNodes);
       }
 
       const iframeTemplate = document.createElement('template');
       iframeTemplate.innerHTML = DOMPurify.sanitize(match[0], {
-        ADD_TAGS: ['iframe'],
-        ADD_ATTR: ['src', 'width', 'height', 'frameborder', 'allow', 'allowfullscreen', 'loading', 'title', 'referrerpolicy']
+        ADD_TAGS: ['iframe', 'audio-player'],
+        ADD_ATTR: ['src', 'width', 'height', 'frameborder', 'allow', 'allowfullscreen', 'loading', 'title', 'referrerpolicy', 'label']
       });
       const iframe = iframeTemplate.content.querySelector('iframe');
       if (iframe) {
@@ -79,12 +79,109 @@ async function loadDocument() {
     if (finalChunk.trim()) {
       const chunk = document.createElement('div');
       chunk.innerHTML = DOMPurify.sanitize(marked.parse(finalChunk), {
-        ADD_TAGS: ['iframe'],
-        ADD_ATTR: ['src', 'width', 'height', 'frameborder', 'allow', 'allowfullscreen', 'loading', 'title', 'referrerpolicy']
+        ADD_TAGS: ['iframe', 'audio-player'],
+        ADD_ATTR: ['src', 'width', 'height', 'frameborder', 'allow', 'allowfullscreen', 'loading', 'title', 'referrerpolicy', 'label']
       });
       rendered.append(...chunk.childNodes);
     }
     content.replaceChildren(...rendered.childNodes);
+    initCustomAudioPlayers();
+
+    function initCustomAudioPlayers() {
+      content.querySelectorAll('audio-player').forEach((element) => {
+        const src = element.getAttribute('src');
+        const label = element.getAttribute('label') || 'Audio track';
+        if (!src) return;
+
+        const audio = document.createElement('audio');
+        audio.preload = 'metadata';
+        audio.src = src;
+
+        const player = document.createElement('div');
+        player.className = 'custom-audio-player';
+
+        const toggle = document.createElement('button');
+        toggle.type = 'button';
+        toggle.className = 'custom-audio-toggle';
+        toggle.setAttribute('aria-label', `Play ${label}`);
+        toggle.innerHTML = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
+
+        const main = document.createElement('div');
+        main.className = 'custom-audio-main';
+
+        const title = document.createElement('span');
+        title.className = 'custom-audio-label';
+        title.textContent = label;
+
+        const progress = document.createElement('input');
+        progress.type = 'range';
+        progress.className = 'custom-audio-progress';
+        progress.min = '0';
+        progress.max = '100';
+        progress.value = '0';
+        progress.setAttribute('aria-label', `Seek ${label}`);
+
+        const time = document.createElement('span');
+        time.className = 'custom-audio-time';
+        time.textContent = '0:00';
+
+        main.append(title, progress);
+        player.append(toggle, main, time);
+        element.replaceChildren(player);
+
+        const formatTime = (seconds) => {
+          if (!Number.isFinite(seconds)) return '0:00';
+          const minutes = Math.floor(seconds / 60);
+          const remaining = Math.floor(seconds % 60);
+          return `${minutes}:${remaining.toString().padStart(2, '0')}`;
+        };
+
+        toggle.addEventListener('click', async () => {
+          if (!audio.paused) {
+            audio.pause();
+            return;
+          }
+          content.querySelectorAll('audio').forEach((other) => {
+            if (other !== audio) other.pause();
+          });
+          try {
+            await audio.play();
+          } catch {
+            time.textContent = 'Unavailable';
+          }
+        });
+
+        audio.addEventListener('play', () => {
+          toggle.setAttribute('aria-label', `Pause ${label}`);
+          toggle.innerHTML = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>';
+        });
+
+        audio.addEventListener('pause', () => {
+          toggle.setAttribute('aria-label', `Play ${label}`);
+          toggle.innerHTML = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
+        });
+
+        audio.addEventListener('loadedmetadata', () => {
+          time.textContent = `${formatTime(audio.currentTime)} / ${formatTime(audio.duration)}`;
+        });
+
+        audio.addEventListener('timeupdate', () => {
+          if (audio.duration) progress.value = String((audio.currentTime / audio.duration) * 100);
+          time.textContent = `${formatTime(audio.currentTime)} / ${formatTime(audio.duration)}`;
+        });
+
+        progress.addEventListener('input', () => {
+          if (audio.duration) audio.currentTime = (Number(progress.value) / 100) * audio.duration;
+        });
+
+        audio.addEventListener('ended', () => {
+          progress.value = '0';
+          time.textContent = `0:00 / ${formatTime(audio.duration)}`;
+        });
+
+        element.append(audio);
+      });
+    }
 
     if (week && (folder === 'makes' || folder === 'reflections')) {
       const pairedFolder = folder === 'makes' ? 'reflections' : 'makes';

@@ -1,17 +1,17 @@
 # Week 9 – Bots & Generators
 
 ## The Artifact
-https://drive.google.com/file/d/18ZwbY7iFCB2Xf2EHqkUu6QC2n-zy2ry2/view?usp=sharing
+<audio-player src="audio/we-shine-tonight.mp3" label="We shine tonight"></audio-player>
 - “Give me a fun, lively song that sounds like young people would like. This song should be positive and have pop and dance-pop influences.”
 
 - I chose this song because I thought it hit the nail on the head in relation to its prompt. I thought that the user could see how the trend in music has been evolving, specifically with kids' music. This song sounds very similar to many of the songs I would pay for the kids I would babysit, and I thought that because it sounds so similar, one can see the trends in pop culture. 
 
-https://drive.google.com/file/d/15SIx3zMRqnoQrNnZOMxRxIkrcmvuK8CC/view?usp=sharing
+<audio-player src="audio/too-much-never.mp3" label="Too much never"></audio-player>
 - “Make me a song that sounds like a mix of R&B, Pop, and Hip Hop. This should be a mix of Beyoncé, Rihanna, and Mariah Carey. This song should be sassy, fierce, and fun.”
 
 - I thought that this song sounded very similar to the styles provided. I also began to include artist names after this to see if it would alter the voice that was singing. I thought that this showed us how this style has evolved over the years and the differences between artists. I first started with a general prompt, then I added in the specific artists, which showed the diversity that can fall into music. 
 
-https://drive.google.com/file/d/1neF3oNHfzqp2qW4uDETLrqpi_EYt-a7T/view?usp=sharing
+<audio-player src="audio/side-of-the-bed.mp3" label="Side of the bed"></audio-player>
 - “Make me a song that sounds like a mix of Lana Del Rey, Gracie Abrams, and Taylor Swift. This song should be emotional, sad, and meaningful. “
 
 - This was an addition to the assignment idea (as it is a different prompt)  that I wanted to see if it would alter the outcomes with positive connotations. This was one of the only emotional songs that I generated. My first attempt did not include the descriptions of what the song should be. At first, it was a little more upbeat, like the previous songs. After adding further descriptors, I found that it gave me what I was looking for. I thought this was best because I could actually see some of these artists releasing something that sounded like the generated song. 
