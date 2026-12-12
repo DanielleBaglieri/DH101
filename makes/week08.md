@@ -1,7 +1,7 @@
 # Week 8 – Networks of Knowledge & Power
 
 ## The Artifact
-https://kumu.io/danielle-b24/dh101-make-7#dh101 
+<iframe src="https://embed.kumu.io/0a6fe565cfc8a9ca4a735770069ffbc7" width="940" height="600" frameborder="0"></iframe>
 
 This map highlights the discussions going on about AI. This is specifically related to the criticising of AI and how it operates.
 We look at: 
