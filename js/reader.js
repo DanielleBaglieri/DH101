@@ -46,7 +46,7 @@ async function loadDocument() {
       if (href?.endsWith('.md')) {
         const documentPath = new URL(href).pathname.replace(/^\//, '');
         if (/^(makes|reflections|pages)\/[\w-]+\.md$/.test(documentPath)) {
-          element.setAttribute('href', `reader.html?source=${encodeURIComponent(documentPath)}`);
+          element.setAttribute('href', `reader.html?v=20261212&source=${encodeURIComponent(documentPath)}`);
         }
       }
     });
@@ -59,7 +59,7 @@ async function loadDocument() {
       if (pairedFolder !== 'makes' || availableMakeWeeks.has(week)) {
         const link = document.createElement('a');
         link.className = 'btn btn-secondary';
-        link.href = `reader.html?source=${encodeURIComponent(pairedSource)}`;
+        link.href = `reader.html?v=20261212&source=${encodeURIComponent(pairedSource)}`;
         link.textContent = folder === 'makes' ? 'Read the reflection' : 'View the make';
         related.append(link);
       }
