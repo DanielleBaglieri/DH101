@@ -1,9 +1,8 @@
 # Week 12 – AI & Ecology
 
 ## The Artifact
-https://horse-wzvnhl.my.canva.site/ 
+<iframe src="https://www.canva.com/design/DAHbTTnVtA0/DVxXvMJbabYkNV1X-mraFw/view?embed" width="940" height="600" frameborder="0" allowfullscreen="allowfullscreen" allow="fullscreen"></iframe>
 
-This website highlights the enivronmental impacts that AI has, specifically engaging with water usage.
 
 ## Process Notes
 How did you make this?

@@ -40,7 +40,8 @@ async function loadDocument() {
       'www.google.com',
       'drive.google.com',
       'drive.usercontent.google.com',
-      'horse-wzvnhl.my.canva.site'
+      'horse-wzvnhl.my.canva.site',
+      'www.canva.com'
     ]);
     let cursor = 0;
 
