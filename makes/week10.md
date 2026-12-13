@@ -1,9 +1,7 @@
 # Week 10 – Games & Play
 
 ## The Artifact
-file:///Users/daniellebaglieri/Downloads/DH%20-%20Make%209%20(1).html 
-
-This link leads to a game that I created. The assignmnet was to look at and investigate the interactions and relationship between AI and humans. This relationship was in regaurds to this question: "How does AI change our relationship to play, rules, and narrative?"
+<iframe src="../artifacts/week10/index.html" width="940" height="600" frameborder="0"></iframe>
 
 ## Process Notes
 What is your game about?
@@ -49,4 +47,4 @@ What would you do differently?
 - Tools used: Twine and ChatGPT
 - AI prompts (summary): Prompts where along the lines of this example “Give me an idea and example of an unethical/ethical use of AI in the classroom. Make sure you can give me a story structure.”
 - What AI generated: A story that either was based on an ethical or unethical prompt.
-- What you changed or decided: From there I was able to manipulate and alter the prompt however I wanted in order to fit the ideas I had. 
+- What you changed or decided: From there I was able to manipulate and alter the prompt however I wanted in order to fit the ideas I had.

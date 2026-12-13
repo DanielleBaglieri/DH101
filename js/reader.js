@@ -63,8 +63,13 @@ async function loadDocument() {
       const iframe = iframeTemplate.content.querySelector('iframe');
       if (iframe) {
         try {
-          const url = new URL(iframe.src);
-          if (url.protocol === 'https:' && allowedEmbedHosts.has(url.hostname)) {
+          const rawSrc = iframe.getAttribute('src');
+          if (!rawSrc) continue;
+          const url = /^[a-z][a-z\d+.-]*:/i.test(rawSrc)
+            ? new URL(rawSrc)
+            : new URL(rawSrc, new URL(source, window.location.href));
+          iframe.src = url.href;
+          if ((url.protocol === 'https:' && allowedEmbedHosts.has(url.hostname)) || url.origin === window.location.origin) {
             rendered.append(iframe);
           }
         } catch {
