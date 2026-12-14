@@ -3,6 +3,8 @@
 ## The Artifact
 <iframe src="https://www.canva.com/design/DAHbTTnVtA0/DVxXvMJbabYkNV1X-mraFw/view?embed" width="940" height="600" frameborder="0" allowfullscreen="allowfullscreen" allow="fullscreen"></iframe>
 
+This make is a website that is in Canva. It highlights the environmental issues and arguements that are surrounding AI in the modern world. It goes over water usage (key facts and numerical data) and how it impact people. 
+
 
 ## Process Notes
 How did you make this?

@@ -3,6 +3,8 @@
 ## The Artifact
 ![](../images/Make-10.png)
 
+This make highlights the inhumane labor conditions that people have to experience. I wanted to discuss the problem and the potential solutions that can come about. 
+
 ## Process Notes
 How did you make this?
 

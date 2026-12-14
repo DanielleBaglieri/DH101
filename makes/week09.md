@@ -1,6 +1,8 @@
 # Week 9 – Bots & Generators
 
 ## The Artifact
+This make is all about AI and music. For this I used to took Suno and gave it prompts for songs it should generate.
+
 <audio-player src="audio/we-shine-tonight.mp3" label="We shine tonight"></audio-player>
 - “Give me a fun, lively song that sounds like young people would like. This song should be positive and have pop and dance-pop influences.”
 

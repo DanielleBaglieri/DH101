@@ -1,4 +1,4 @@
-# Week 2 – Reverse Engineering
+# Week 1 – Reverse Engineering
 
 ## The Artifact
 What Is Being Made? 

@@ -3,6 +3,8 @@
 ## The Artifact
 ![](../images/fakenewspaper.png)
 
+This make is a fake newspaper. It highlight a fictional future that I imagined could happen it we interacted with AI in a new and different way. 
+
 ## Process Notes
 
 What future does this depict? (Year, key events)

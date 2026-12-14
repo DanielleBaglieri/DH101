@@ -3,6 +3,8 @@
 ## The Artifact
 ![](../images/make4-week5.gif)
 
+This make shows a gif that I created. It is taken from a scene from the show New Girl and it is a second or two long. 
+
 ## Process Notes
 How did you make this? 
 

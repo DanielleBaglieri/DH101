@@ -3,6 +3,8 @@
 ## The Artifact
 <iframe src="../artifacts/week10/index.html" width="940" height="600" frameborder="0"></iframe>
 
+This make is an interactive game the highlights how we think about ethics and AI. 
+
 ## Process Notes
 What is your game about?
 
