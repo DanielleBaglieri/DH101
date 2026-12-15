@@ -1,7 +1,7 @@
 # Week 4 – Comic & Storytelling
 
 ## The Artifact
-![The activity for this week was to create a comic with AI that demonstrated a storyline within 6 panels. I created a comic that focused students trust of AI without fact checking the data that they are given.](../images/Comic-1.png)
+![The activity for this week was to create a comic with AI that demonstrated a storyline within 6 panels. I created a comic that focused students trust of AI without fact checking the data that they are given.](images/Comic-1.png)
 
 ## Process Notes
 *How did you make this?*
