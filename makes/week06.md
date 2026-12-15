@@ -2,8 +2,8 @@
 
 ## The Artifact
 The articact that was made was created with the tool Voyant. Each student in the class was able to choose a piece of literature and then compare Voyant and ChatGPT. We compared what each tool consideres meaning and what is closer to traditional meaning. 
-![Word count in a collage](../images/make6-words.png)
-![Word count in a line graph](../images/make6-linegraph.png)
+![Word count in a collage](images/make6-words.png)
+![Word count in a line graph](images/make6-linegraph.png)
 
 ## Process Notes
 Voyant Analysis (Summary)
