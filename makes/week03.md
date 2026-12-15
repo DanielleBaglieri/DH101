@@ -6,8 +6,7 @@ First Image (Description of user)
 ![This is an image that I described to ChatGPT. It is a descrition of a white, itallian american girl who has round features. It had brown hair with highlights and glasses.](../images/image-1.png)
 
 Second Image (Changed made after first image created)
-This image has the same description just with purple curly hair.
-![](../images/image-2.png)
+![This image has the same description just with purple curly hair.](../images/image-2.png)
 
 ## Process Notes
 *How did you make this?*

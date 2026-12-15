@@ -1,9 +1,7 @@
 # Week 13 – Futures of AI & Humanity
 
 ## The Artifact
-![](../images/fakenewspaper.png)
-
-This make is a fake newspaper. It highlight a fictional future that I imagined could happen it we interacted with AI in a new and different way. 
+![This make is a fake newspaper. It highlight a fictional future that I imagined could happen it we interacted with AI in a new and different way.](../images/fakenewspaper.png)
 
 ## Process Notes
 
